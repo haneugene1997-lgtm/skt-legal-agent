@@ -1,0 +1,11 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #08080d; color: #e5e5ea; font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif; }
+textarea::placeholder { color: #48484a; }
+textarea:focus { outline: none; border-color: rgba(0,122,255,0.3); }
+@keyframes pulse {
+  0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+  40% { opacity: 1; transform: scale(1); }
+}
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.08); border-radius: 3px; }
